@@ -1,0 +1,178 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="css/reset.css">
+        <link rel="stylesheet" href="css/padrao.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header class="bg1 fxw">
+            <section class="s1 fxw col-xl-10">
+                <div class="col-xl-12 fxw fc">
+                    <div class="xl">
+                        <h1 class="ct">Carlos</h1>
+                    </div>
+                    <div class="xl lado">
+                        <a href="#usuario"><img class="col-xl-1" src="imagem/user.png"></a>
+                    </div>
+                    <div class="xl">
+                        <img class="col-xl-3 " src="imagem/pont.png">
+                    </div>
+                </div>
+                <section class="fxw col-xl-12 sx">
+                <section class="aluguel fxw centraliza col-xl-10">
+                    <div class="col-xl-2">
+                        <h1>Cidade</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>Bairro</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>Rua</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>Nº da casa</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>CEP</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>Ponto de Referência</h1>
+                    </div>
+                </section>
+                <section class="col-xl-2 modificaaluguel fxw">
+                    <div class="col-xl-4">
+                        <h1>Editar</h1>
+                    </div>
+                    <div class="col-xl-4 ">
+                        <h1>Deletar</h1>
+                    </div>
+                    <div class="col-xl-4">
+                        <h1>Imagem</h1>
+                    </div>
+                </section>
+            </section>
+            <section class="fxw col-xl-12 sk">
+                <section class="aluguel fxw centraliza col-xl-10">
+                    <div class="col-xl-2">
+                        <h1>Araxá</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>Pão de açucar</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>Alírio Texeira</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>540</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>38181-592</h1>
+                    </div>
+                    <div class="col-xl-2">
+                        <h1>Casa com portão para o nether e não no sentido de minecraft</h1>
+                    </div>
+                </section>
+                <section class="col-xl-2 modificaaluguel fxw centraliza">
+                    <div class="col-xl-4">
+                        <a href="#editar"><img class="col-xl-3" src="imagem/editar.png"></a>
+                    </div>
+                    <div class="col-xl-4">
+                        <a href="#deletar"><img class="col-xl-3" src="imagem/delte.png"></a>
+                    </div>
+                    <div class="col-xl-4">
+                        <a href="#imagem"><img class="col-xl-3" src="imagem/16410.png"></a>
+                    </div>
+                </section>
+            </section>
+            </section>
+
+
+            <section class="col-xl-1 border">
+            </section>
+            
+            <section class="s3 col-xl-1 centraliza bg2 baixo">
+                <a href="#cadastrar"><div><img class="especial" src="imagem/espe.png"></div></a>
+                <a href="cliente.html"><div class="dc"><img src="imagem/cliente.png"></div></a>
+                <a href="index.html"><div class="dc"><img src="imagem/house.png"></div></a>
+                <a href="encomendas.html"><div class="dc"><img src="imagem/enco.png"></div></a>
+                <a href="motos.html"><div class="dc"><img src="imagem/motorbike.png"></div></a>
+            </section>
+        </header>
+        <section id="editar" class="edit centraliza">
+            <h6>Cidade</h6>
+            <select>
+                <option>Araxá</option>
+                <option>Uberaba</option>
+                <option>Belo Horizonte</option>
+                <option>Uberlândia</option>
+            </select>
+            <h6>Bairro</h6>
+            <input>
+            <h6>Rua</h6>
+            <input>
+            <h6>Nº da casa</h6>
+            <input type="number">
+            <h6>CEP</h6>
+            <input type="number">
+            <h6>Ponto de Referência</h6>
+            <input>
+            <input type="submit" value="EDITAR">
+            <a href="#"><button>CANCELAR</button></a>
+        </section>
+        <section id="deletar" class="delet centraliza">
+            <h6>Cidade</h6>
+            <select disabled>
+                <option>Araxá</option>
+                <option>Uberaba</option>
+                <option>Belo Horizonte</option>
+                <option>Uberlândia</option>
+            </select>
+            <h6>Bairro</h6>
+            <input readonly>
+            <h6>Rua</h6>
+            <input readonly>
+            <h6>Nº da casa</h6>
+            <input type="number" readonly>
+            <h6>CEP</h6>
+            <input type="number" readonly>
+            <h6>Ponto de Referência</h6>
+            <input readonly>
+            <input type="submit" value="DELETAR PERMANTEMENTE">
+            <a href="#"><button>CANCELAR</button></a>
+        </section>
+        <section id="cadastrar" class="fxw centraliza login">
+            <div class="arr">
+                <h6>NOME</h6>
+                <input>
+                <h6>E-mail ou telefone</h6>
+                <input>
+                <h6>Senha</h6>
+                <input type="password">
+                <input type="submit" value="CADASTRAR">
+                <a href="#"><button>CANCELAR</button></a>
+            </div>
+        </section>
+        <section id="imagem" class="image centraliza">
+            <div class="arr1">
+                <h6>Foto da casa (opcional)</h6>
+                <input type="file">
+                <h6>Deixe uma mensagem para o entregador</h6>
+                <input>
+                <input type="submit" value="ENVIAR">
+                <a href="#"><button>CANCELAR</button></a>
+            </div>
+        </section>
+        <section id="usuario" class="user centraliza">
+            <div class="arr">
+                <h6>Usuário</h6>
+                <input>
+                <h6>Senha</h6>
+                <input type="password">
+                <h6>Confirme sua senha</h6>
+                <input type="password">
+                <input type="submit" value="ENTRAR">
+                <a href=""><button>CANCELAR</button></a>
+            </div>
+        </section>
+    </body>
+</html>

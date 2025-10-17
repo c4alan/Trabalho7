@@ -1,0 +1,285 @@
+ /* padrão de computador*/
+@media (max-width: 4000px)  {
+    .lsa{
+        height: 10%;
+        padding-top: 4%;
+    }
+    .ct{
+        font-size: 20px;
+        color: black;
+        margin-top: 22%;
+    }
+    .bg1{
+        height: 100%;
+    }
+    
+    .mv{
+        padding-left: 5%;
+        height: 20%;
+    }
+    .rel div{
+        border: 1px solid black;
+        padding: 10px;
+        height: 50px;
+    }
+    .tup{
+        padding-top: 23px;
+    }
+    .xl{
+        width: 3%;
+    }
+    .xl img{
+        width: 100%;
+    }
+    .lado{
+        margin-left: 2%;
+    }
+    .border{
+        border: 1px solid black;
+    }
+    .s3 .especial{
+        margin-bottom: 120;
+    }
+    .s3 img{
+        width: 50px;
+        height: 50px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    .aluguel div{
+        border: 1px solid white;
+        padding: 10px;
+        height: 50px;
+        overflow-y: auto;
+        overflow-x: auto;
+    }
+    .modificaaluguel div{
+        border: 1px solid white;
+        padding: 10px;
+        height: 50px;
+    }
+
+     .sk{
+          margin-top: -299px;       
+    }
+    .dc{
+        margin-top: 30px;
+    }
+    .sx{
+        height: 25px;
+    }
+    .fc{
+        height: 0;
+        
+    }
+    .edit{
+        position: fixed;
+        z-index: 2;
+        top: 200px;
+        left: 38%;
+        width: 500px;
+        height: 560px;
+        display: none;
+        background-color: rgba(0, 128, 0, 0.734);
+    }
+    .edit h6{
+        font-size: 20px;
+    }
+    .edit input[type="submit"]{
+        background-color: rgb(7, 165, 190);
+        color: white;
+        border: none;
+    }
+    .edit input,select{
+        width: 80%;
+        height: 8%;
+        margin-bottom: 2%;
+    }
+    .edit button{
+        width: 80%;
+        height: 8%;
+        background-color: crimson;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+
+    .delet{
+        position: fixed;
+        z-index: 2;
+        top: 200px;
+        left: 38%;
+        width: 500px;
+        height: 560px;
+        display: none;
+    }
+    .delet h6{
+        font-size: 20px;
+    }
+    .delet input[type="submit"]{
+        background-color: rgb(7, 165, 190);
+        color: white;
+        border: none;
+    }
+    .delet input,select{
+        width: 80%;
+        height: 8%;
+        margin-bottom: 2%;
+    }
+    .delet button{
+        width: 80%;
+        height: 8%;
+        background-color: crimson;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    .login{
+        position: fixed;
+        z-index: 2;
+        top: 200px;
+        left: 38%;
+        width: 500px;
+        height: 460px;
+        display: none;
+        background-color: rgba(135, 207, 235, 0.687);
+    }
+    .login h6{
+        font-size: 20px;
+    }
+    .login input[type="submit"]{
+        background-color: gold;
+        color: white;
+        border: none;
+    }
+    .login input{
+        width: 80%;
+        height: 8%;
+        margin-bottom: 2%;
+        background-color: gray;
+    }
+    .login button{
+        width: 80%;
+        height: 8%;
+        background-color: crimson;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+    .login input[type="files"]{
+        width: 80px;
+    }
+
+
+    .image{
+        position: fixed;
+        z-index: 2;
+        top: 200px;
+        left: 38%;
+        width: 500px;
+        height: 460px;
+        display: none;
+        background-color: rgba(135, 207, 235, 0.687);
+    }
+    .image h6{
+        font-size: 20px;
+    }
+    .image input[type="submit"]{
+        background-color: rgb(92, 166, 240);
+        color: white;
+        border: none;
+    }
+    .image input{
+        width: 80%;
+        height: 8%;
+        margin-bottom: 2%;
+        background-color: gray;
+    }
+    .image button{
+        width: 80%;
+        height: 8%;
+        background-color: crimson;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+
+    body:has(#editar:target) .edit{
+        display: block;
+    }
+    body:has(#deletar:target) .delet{
+        display: block;
+    }
+    body:has(#cadastrar:target) .login{
+        display: block;
+    }
+    body:has(#imagem:target) .image{
+        display: block;
+    }
+    body:has(#usuario:target) .user{
+        display: block;
+    }
+ 
+
+    .delet{
+        background-color: rgba(255, 166, 0, 0.87);
+    }
+    .delet input[type="submit"]{
+        background-color: red;
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+    .arr{
+        margin-top: 12%;
+    }
+    .arr1{
+        margin-top: 16%;
+    }
+    .user{
+        position: fixed;
+        z-index: 2;
+        top: 200px;
+        left: 38%;
+        width: 500px;
+        height: 460px;
+        display: none;
+        background-color: rgba(255, 255, 255, 0.702);
+    }
+    .user h6{
+        font-size: 20px;
+    }
+    .user input[type="submit"]{
+        background-color: green;
+        color: white;
+        border: none;
+    }
+    .user input{
+        width: 80%;
+        height: 8%;
+        margin-bottom: 2%;
+        background-color: gray;
+    }
+    .user button{
+        width: 80%;
+        height: 8%;
+        background-color: crimson;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+    .user input[type="files"]{
+        width: 80px;
+    }
+}
+ /* padrão de tablet*/
+@media (max-width: 768px) {
+   
+}
+ /*padrão de celular*/
+@media (max-width: 576px) {
+    
+}
